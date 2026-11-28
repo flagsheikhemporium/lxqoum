@@ -1,0 +1,18 @@
+# free signals: https://194-242-56-10.sslip.io/m/gh
+.git
+.venv
+venv
+.env
+**/__pycache__
+.pytest_cache
+.ruff_cache
+dist
+build
+tests
+docs
+examples
+*.zip
+
+Start quantforge.command
+Start quantforge.bat
+docs/assets/screenshots
