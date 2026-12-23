@@ -142,3 +142,4 @@ First public release.
 * **data**: Yahoo, Polygon, FMP, Alpha Vantage, FRED; disk cache; provenance on every frame.
 * **viz**: 25 Plotly charts. **app**: 8-page Streamlit dashboard.
 * 8 step-by-step tutorials, executed in CI.
+- 2026-12-23: maintenance note
